@@ -1,0 +1,6 @@
+backtrader==1.9.76.123
+pandas
+numpy
+yfinance
+PySide6
+matplotlib
